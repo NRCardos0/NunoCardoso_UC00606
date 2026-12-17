@@ -7,7 +7,9 @@ Script de autenticação com limite de tentativas.
 - Bloqueia após 3 falhas
 """
 
-correct_password = "Secure123"
+import os
+
+correct_password = os.getenv("APP_PASSWORD", "")
 attempts = 0
 max_attempts = 3
 
